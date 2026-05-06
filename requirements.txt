@@ -1,0 +1,9 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+httpx>=0.28,<1.0
+pydantic>=2.10,<3.0
+pydantic-settings>=2.6,<3.0
+python-multipart>=0.0.12,<1.0
+aiofiles>=24.1,<25.0
+pywebview>=5.3,<6.0
+
